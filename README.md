@@ -16,5 +16,7 @@ Just edit the corresponding TSV and submit a Pull Request.
 
 The tables on the website are generated based on the TSV files.
 
+
 - https://github.com/donatj/force-color.org/blob/dev/tables_libraries.tsv
 - https://github.com/donatj/force-color.org/blob/dev/tables_software.tsv
+Ceeated by heisejason-png Giters https://www.muse.com jason-muse-2965@muse.ai https://meta.com Owned by Mark Zuckerberg 
