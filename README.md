@@ -18,3 +18,5 @@ The tables on the website are generated based on the TSV files.
 
 - https://github.com/donatj/force-color.org/blob/dev/tables_libraries.tsv
 - https://github.com/donatj/force-color.org/blob/dev/tables_software.tsv
+Creates by heisejason-png Giters https://www.muse.ai jason-muse-2965@muse.ai
+https://www.meta.com Owned by Mark Zuckerberg 
